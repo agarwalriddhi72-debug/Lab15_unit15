@@ -34,3 +34,9 @@ ax_bottom.plot(ind_var2, dep_var2, linewidth = 3, color = 'blue')
 ax_bottom.set_title('First 5000 Cubes', fontsize = 24, loc = 'center')
 ax_bottom.set_xlabel('Value', fontsize = 14)
 ax_bottom.set_ylabel('Cube of Value', fontsize = 14)
+
+#Spacing between 2 graphs
+plt.tight_layout(pad = 3.0)
+
+#Saving the plot as a file
+plt.savefig("combined_cubes.png", bbox_inches = 'tight', pad_inches = 1.0)
