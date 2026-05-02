@@ -22,3 +22,9 @@ plt.style.use('dark_background')
 
 #Creating subplots (Challenge)
 figure, (ax_top, ax_bottom) = plt.subplots(2,1)
+
+# Top graph
+ax_top.plot(ind_var1, dep_var1, linewidth = 3, color = 'blue')
+ax_top.set_title('First 5 Cubes', fontsize = 24, loc = 'center')
+ax_top.set_xlabel('Value', fontsize = 14)
+ax_top.set_ylabel('Cube of Value', fontsize = 14)
